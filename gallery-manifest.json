@@ -58,11 +58,18 @@
     "aspect_ratio": 1.333,
     "alt_text": "Palmer perched on a brewery chair",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-11",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-11",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/cherry-st-brewing.jpg",
@@ -337,16 +344,16 @@
     "aspect_ratio": 1.333,
     "alt_text": "Palmer and Rosie, fully off duty",
     "note": "Same photo as palmer-and-rosie-floor.jpg; they share one post history.",
-    "posted": false,
-    "last_posted_on": "",
-    "scheduled": true,
-    "scheduled_on": "2026-10-28",
+    "posted": true,
+    "last_posted_on": "2026-10-28",
+    "scheduled": false,
+    "scheduled_on": "",
     "posts": [
       {
         "date": "2026-10-28",
         "platform": "instagram",
         "via": "metricool",
-        "status": "scheduled"
+        "status": "posted"
       }
     ]
   },
@@ -390,11 +397,18 @@
     "aspect_ratio": 1.333,
     "alt_text": "Palmer at an outdoor brewery table",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-02",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-02",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/palmer-and-rosie-floor.jpg",
@@ -409,16 +423,16 @@
     "aspect_ratio": 1.333,
     "alt_text": "Palmer and Rosie sprawled out at home",
     "note": "Original not found in ~/Pictures/French Bulldogs. Same photo as off-duty-nap.jpg; they share one post history.",
-    "posted": false,
-    "last_posted_on": "",
-    "scheduled": true,
-    "scheduled_on": "2026-10-28",
+    "posted": true,
+    "last_posted_on": "2026-10-28",
+    "scheduled": false,
+    "scheduled_on": "",
     "posts": [
       {
         "date": "2026-10-28",
         "platform": "instagram",
         "via": "metricool",
-        "status": "scheduled"
+        "status": "posted"
       }
     ]
   },
@@ -437,8 +451,8 @@
     "note": "",
     "posted": true,
     "last_posted_on": "2026-07-20",
-    "scheduled": true,
-    "scheduled_on": "2026-10-26",
+    "scheduled": false,
+    "scheduled_on": "",
     "posts": [
       {
         "date": "2026-07-20",
@@ -446,12 +460,6 @@
         "via": "post.js",
         "status": "posted",
         "instagram_media_id": "18106945178094724"
-      },
-      {
-        "date": "2026-10-26",
-        "platform": "instagram",
-        "via": "metricool",
-        "status": "scheduled"
       }
     ]
   },
@@ -487,11 +495,18 @@
     "aspect_ratio": 1.333,
     "alt_text": "Palmer belly-up on her backyard cot",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-04",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-04",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/palmer-brewery-bed-beer.jpg",
@@ -667,11 +682,18 @@
     "aspect_ratio": 1.333,
     "alt_text": "Palmer posing on a stool under the Gate City Brewing sign",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-23",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-23",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/palmer-harness-look-up.jpg",
@@ -994,9 +1016,16 @@
     "note": "",
     "posted": false,
     "last_posted_on": "",
-    "scheduled": false,
-    "scheduled_on": "",
-    "posts": []
+    "scheduled": true,
+    "scheduled_on": "2026-12-07",
+    "posts": [
+      {
+        "date": "2026-12-07",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "scheduled"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/palmer-rosie-beanbag.jpg",
@@ -1108,9 +1137,16 @@
     "note": "Good Lindsay BTS candidate.",
     "posted": false,
     "last_posted_on": "",
-    "scheduled": false,
-    "scheduled_on": "",
-    "posts": []
+    "scheduled": true,
+    "scheduled_on": "2026-12-09",
+    "posts": [
+      {
+        "date": "2026-12-09",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "scheduled"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/palmer-rosie-matching-pajamas.jpg",
@@ -1144,11 +1180,18 @@
     "aspect_ratio": 0.75,
     "alt_text": "Palmer and Rosie sitting side by side, waiting on a treat",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-25",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-25",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/palmer-rosie-twin-chairs.jpg",
@@ -1163,11 +1206,18 @@
     "aspect_ratio": 1.778,
     "alt_text": "Palmer and Rosie on matching chairs with their toys",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-30",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-30",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/palmer-rosie-woofmas-cookie.jpg",
@@ -1220,11 +1270,18 @@
     "aspect_ratio": 0.75,
     "alt_text": "Palmer on a bar bench in front of a Shepherd's Men growler",
     "note": "Likely Buck Bald Brewing (GPS: Murphy, NC); confirm before naming the venue.",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-10-26",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-10-26",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/palmer-sherpa-blanket.jpg",
@@ -1266,11 +1323,18 @@
     "aspect_ratio": 0.75,
     "alt_text": "Palmer perched on the backyard stone wall",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-09",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-09",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/palmer-sunbeam-plant.jpg",
@@ -1314,9 +1378,16 @@
     "note": "",
     "posted": false,
     "last_posted_on": "",
-    "scheduled": false,
-    "scheduled_on": "",
-    "posts": []
+    "scheduled": true,
+    "scheduled_on": "2026-12-02",
+    "posts": [
+      {
+        "date": "2026-12-02",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "scheduled"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/palmer-tufted-chair.jpg",
@@ -1369,11 +1440,18 @@
     "aspect_ratio": 1.333,
     "alt_text": "Palmer with a pink drink garnish",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-16",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-16",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/porch-table.jpg",
@@ -1388,11 +1466,18 @@
     "aspect_ratio": 0.75,
     "alt_text": "Rosie on a porch table",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-20",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-20",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/portrait-leash.jpg",
@@ -1464,11 +1549,18 @@
     "aspect_ratio": 0.75,
     "alt_text": "Rosie peeking over the blanket at bedtime",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-13",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-13",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/rosie-brewery-chair.jpg",
@@ -1593,16 +1685,16 @@
     "aspect_ratio": 0.75,
     "alt_text": "Rosie surveying the deck from a side table",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
-    "scheduled": true,
-    "scheduled_on": "2026-10-30",
+    "posted": true,
+    "last_posted_on": "2026-10-30",
+    "scheduled": false,
+    "scheduled_on": "",
     "posts": [
       {
         "date": "2026-10-30",
         "platform": "instagram",
         "via": "metricool",
-        "status": "scheduled"
+        "status": "posted"
       }
     ]
   },
@@ -1619,11 +1711,18 @@
     "aspect_ratio": 0.75,
     "alt_text": "Rosie wearing a donut pillow on the porch",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-27",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-27",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/rosie-floor-sit.jpg",
@@ -1638,11 +1737,18 @@
     "aspect_ratio": 0.75,
     "alt_text": "Rosie sitting at attention on the hardwood",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-18",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-18",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/rosie-full-stare.jpg",
@@ -1926,9 +2032,16 @@
     "note": "",
     "posted": false,
     "last_posted_on": "",
-    "scheduled": false,
-    "scheduled_on": "",
-    "posts": []
+    "scheduled": true,
+    "scheduled_on": "2026-12-04",
+    "posts": [
+      {
+        "date": "2026-12-04",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "scheduled"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/rosie-staircase-lounge.jpg",
@@ -2045,9 +2158,16 @@
     "note": "",
     "posted": false,
     "last_posted_on": "",
-    "scheduled": false,
-    "scheduled_on": "",
-    "posts": []
+    "scheduled": true,
+    "scheduled_on": "2026-12-11",
+    "posts": [
+      {
+        "date": "2026-12-11",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "scheduled"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/rosie-unicorn-hat.jpg",
@@ -2146,11 +2266,18 @@
     "aspect_ratio": 1.333,
     "alt_text": "Rosie on a bar stool with a colorful drink",
     "note": "",
-    "posted": false,
-    "last_posted_on": "",
+    "posted": true,
+    "last_posted_on": "2026-11-06",
     "scheduled": false,
     "scheduled_on": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-06",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   {
     "public_url": "https://frenchiesontap.com/images/gallery/sunday-planning-meeting.jpg",

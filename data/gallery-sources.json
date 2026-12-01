@@ -29,7 +29,14 @@
     "finder_color_tag": "Red",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-11",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "cherry-st-brewing.jpg": {
     "source_filename": "IMG_5293.heic",
@@ -192,7 +199,7 @@
         "date": "2026-10-28",
         "platform": "instagram",
         "via": "metricool",
-        "status": "scheduled"
+        "status": "posted"
       }
     ],
     "same_as": "palmer-and-rosie-floor.jpg"
@@ -220,7 +227,14 @@
     "finder_color_tag": "Red",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-02",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "palmer-and-rosie-floor.jpg": {
     "source_filename": "",
@@ -244,12 +258,6 @@
         "via": "post.js",
         "status": "posted",
         "instagram_media_id": "18106945178094724"
-      },
-      {
-        "date": "2026-10-26",
-        "platform": "instagram",
-        "via": "metricool",
-        "status": "scheduled"
       }
     ]
   },
@@ -267,7 +275,14 @@
     "finder_color_tag": "Red",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-04",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "palmer-brewery-bed-beer.jpg": {
     "source_filename": "IMG_2410.heic",
@@ -370,7 +385,14 @@
     "finder_color_tag": "Red",
     "venue": "Gate City Brewing Company",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-23",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "palmer-harness-look-up.jpg": {
     "source_filename": "IMG_4015.heic",
@@ -530,7 +552,14 @@
     "finder_color_tag": "Red",
     "venue": "Reformation Brewery",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-12-07",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "scheduled"
+      }
+    ]
   },
   "palmer-rosie-beanbag.jpg": {
     "source_filename": "IMG_4741.heic",
@@ -578,7 +607,14 @@
     "finder_color_tag": "Yellow",
     "venue": "",
     "note": "Good Lindsay BTS candidate.",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-12-09",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "scheduled"
+      }
+    ]
   },
   "palmer-rosie-matching-pajamas.jpg": {
     "source_filename": "IMG_4180.heic",
@@ -594,7 +630,14 @@
     "finder_color_tag": "Yellow",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-25",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "palmer-rosie-twin-chairs.jpg": {
     "source_filename": "14A85C08-09F1-4FEE-86B7-E2E8DCB1AD1C.jpeg",
@@ -602,7 +645,14 @@
     "finder_color_tag": "Yellow",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-30",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "palmer-rosie-woofmas-cookie.jpg": {
     "source_filename": "IMG_4421.heic",
@@ -626,7 +676,14 @@
     "finder_color_tag": "Red",
     "venue": "",
     "note": "Likely Buck Bald Brewing (GPS: Murphy, NC); confirm before naming the venue.",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-10-26",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "palmer-sherpa-blanket.jpg": {
     "source_filename": "IMG_0990.heic",
@@ -650,7 +707,14 @@
     "finder_color_tag": "Red",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-09",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "palmer-sunbeam-plant.jpg": {
     "source_filename": "IMG_1319.heic",
@@ -674,7 +738,14 @@
     "finder_color_tag": "Red",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-12-02",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "scheduled"
+      }
+    ]
   },
   "palmer-tufted-chair.jpg": {
     "source_filename": "IMG_3838.heic",
@@ -698,7 +769,14 @@
     "finder_color_tag": "Red",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-16",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "porch-table.jpg": {
     "source_filename": "IMG_4286.heic",
@@ -706,7 +784,14 @@
     "finder_color_tag": "Orange",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-20",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "portrait-leash.jpg": {
     "source_filename": "IMG_4008.heic",
@@ -738,7 +823,14 @@
     "finder_color_tag": "Orange",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-13",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "rosie-brewery-chair.jpg": {
     "source_filename": "IMG_4006.heic",
@@ -806,7 +898,7 @@
         "date": "2026-10-30",
         "platform": "instagram",
         "via": "metricool",
-        "status": "scheduled"
+        "status": "posted"
       }
     ]
   },
@@ -816,7 +908,14 @@
     "finder_color_tag": "Orange",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-27",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "rosie-floor-sit.jpg": {
     "source_filename": "IMG_5807.HEIC",
@@ -824,7 +923,14 @@
     "finder_color_tag": "Orange",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-18",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "rosie-full-stare.jpg": {
     "source_filename": "IMG_4016.heic",
@@ -967,7 +1073,14 @@
     "finder_color_tag": "Orange",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-12-04",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "scheduled"
+      }
+    ]
   },
   "rosie-staircase-lounge.jpg": {
     "source_filename": "IMG_5306.heic",
@@ -1031,7 +1144,14 @@
     "finder_color_tag": "Orange",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-12-11",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "scheduled"
+      }
+    ]
   },
   "rosie-unicorn-hat.jpg": {
     "source_filename": "IMG_4442.heic",
@@ -1079,7 +1199,14 @@
     "finder_color_tag": "Orange",
     "venue": "",
     "note": "",
-    "posts": []
+    "posts": [
+      {
+        "date": "2026-11-06",
+        "platform": "instagram",
+        "via": "metricool",
+        "status": "posted"
+      }
+    ]
   },
   "sunday-planning-meeting.jpg": {
     "source_filename": "IMG_7822.jpeg",
